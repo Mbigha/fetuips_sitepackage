@@ -1,4 +1,4 @@
-Sitepackage for the project "Fetuips Sitepackage"
+Sitepackage for the project "Fetuips Website"
 ==============================================================
 
 Add some explanation here.
