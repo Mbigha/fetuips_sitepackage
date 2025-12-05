@@ -1,0 +1,9 @@
+.program-details {
+  &__image {
+    height: 262px;
+    width: 100%;
+    @media (min-width: $bp-md) {
+      height: 350px;
+    }
+  }
+}

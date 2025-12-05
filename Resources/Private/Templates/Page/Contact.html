@@ -1,0 +1,49 @@
+<f:layout name="Default" />
+<f:section name="Main">
+    <f:asset.script identifier="scrollToElementAdjust"
+             src="EXT:fetuips_sitepackage/Resources/Public/JavaScript/Src/JsPartials/scrollToElementAdjust.js" />
+    <f:render partial="PageBanner" arguments="{_all}" />
+    <div class="contact-us-area pt-100 pb-70">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-6">
+                    <div class="contacts-form">
+                        <f:cObject typoscriptObjectPath="lib.dynamicContent" data="{colPos: '0'}" />
+                    </div>
+                </div>
+                <div class="col-lg-6">
+                    <div class="contact-and-address">
+                        <h2>Contact Us</h2>
+                        <div class="contact-and-address-content">
+                            <div class="row">
+                                <div class="col-lg-6 col-md-6">
+                                    <div class="contact-card">
+                                        <div class="icon">
+                                            <i class="ri-phone-line"></i>
+                                        </div>
+                                        <h4>Contact</h4>
+                                        <div class="text-start">
+                                            <p><b class="text-primary">Mobile</b>: {settings.phone}</p>
+                                            <p>
+                                                <b class="text-primary">Mail</b>: <a href="mailto:{settings.email}">{settings.email}</a>
+                                            </p>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="col-lg-6 col-md-6">
+                                    <div class="contact-card">
+                                        <div class="icon">
+                                            <i class="ri-map-pin-line"></i>
+                                        </div>
+                                        <h4>Address</h4>
+                                        <p class="text-start">{settings.location}</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</f:section>

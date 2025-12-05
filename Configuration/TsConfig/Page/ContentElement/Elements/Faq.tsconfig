@@ -1,0 +1,16 @@
+mod.wizards.newContentElement.wizardItems {
+   // add the content element to the tab "fetuips_sitepackage"
+   fetuips_sitepackage {
+      elements {
+         fetuips_faq {
+            iconIdentifier = content-accordion
+            title = LLL:EXT:fetuips_sitepackage/Resources/Private/Language/locallang_be.xlf:fetuipsFaqTitle
+            description = LLL:EXT:fetuips_sitepackage/Resources/Private/Language/locallang_be.xlf:fetuipsFaqDescription
+            tt_content_defValues {
+               CType = fetuips_faq
+            }
+         }
+      }
+      show := addToList(fetuips_faq)
+   }
+}

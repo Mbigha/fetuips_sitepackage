@@ -1,0 +1,5 @@
+.go-top {
+  &::before {
+    @extend .bg-secondary;
+  }
+}

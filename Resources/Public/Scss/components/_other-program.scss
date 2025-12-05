@@ -1,0 +1,21 @@
+.tranding-box {
+  h4 {
+    line-height: 1;
+  }
+
+  &__title {
+    font-size: 18px;
+    color: $color-neutral-cello;
+
+    &:hover {
+      color: $color-brand-gold;
+    }
+  }
+
+  &__image {
+    width: 90px;
+    height: 80px;
+    background-position: center;
+    background-size: cover;
+  }
+}

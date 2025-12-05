@@ -1,0 +1,32 @@
+############################################
+#### CTYPE: FETUIPS SITEPACKAGE FAQs  ######
+############################################
+
+tt_content.fetuips_faq >
+tt_content.fetuips_faq =< lib.contentElement
+tt_content.fetuips_faq {
+
+    ################
+    ### TEMPLATE ###
+    ################
+    templateName = Faq
+
+    ##########################
+    ### DATA PREPROCESSING ###
+    ##########################
+    dataProcessing {
+        20 = TYPO3\CMS\Frontend\DataProcessing\DatabaseQueryProcessor
+        20 {
+            table = tx_fetuipssitepackage_faq_item
+            pidInList.field = pid
+            where {
+                data = field:uid
+                intval = 1
+                wrap = tt_content=|
+            }
+            orderBy = sorting
+            as = faqs
+        }
+    }
+
+}

@@ -1,0 +1,14 @@
+
+.faq-area {
+  &__image {
+    height: 500px;
+  }
+
+  .accordion .accordion-item .accordion-button {
+    color: $color-brand-blue;
+
+    &::after {
+      color: $color-brand-blue;
+    }
+  }
+}

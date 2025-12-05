@@ -1,0 +1,23 @@
+.why-choose-us {
+  .reason {
+    &__icon {
+      color: $color-brand-gold !important;
+    }
+
+    &__title {
+      &:hover {
+        color: $color-brand-gold !important;
+      }
+    }
+  }
+
+  &__read-more {
+    color: $color-brand-blue;
+    text-decoration: underline;
+    font-size: 18px;
+
+    &:hover {
+      color: $color-brand-gold;
+    }
+  }
+}

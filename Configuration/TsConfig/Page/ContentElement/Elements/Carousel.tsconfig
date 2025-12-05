@@ -1,0 +1,16 @@
+mod.wizards.newContentElement.wizardItems {
+   // add the content element to the tab "fetuips_sitepackage"
+   fetuips_sitepackage {
+      elements {
+         fetuips_carousel {
+            iconIdentifier = content-carousel-image
+            title = LLL:EXT:fetuips_sitepackage/Resources/Private/Language/locallang_be.xlf:fetuipsCarouselTitle
+            description = LLL:EXT:fetuips_sitepackage/Resources/Private/Language/locallang_be.xlf:fetuipsCarouselDescription
+            tt_content_defValues {
+               CType = fetuips_carousel
+            }
+         }
+      }
+      show := addToList(fetuips_carousel)
+   }
+}

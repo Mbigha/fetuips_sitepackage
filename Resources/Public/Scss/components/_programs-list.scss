@@ -1,0 +1,48 @@
+.program {
+  &__image {
+    object-fit: cover;
+    height: 255px;
+
+    @media (min-width: 768px) {
+      height: 285px;
+    }
+  }
+
+  &__content {
+    h4 {
+      font-size: 18px;
+    }
+  }
+
+  .read-more-btn {
+    color: $color-brand-blue;
+
+    &:hover {
+      color: $color-brand-gold;
+    }
+  }
+}
+
+.events-slider.owl-theme {
+  .owl-dots .owl-dot.active span::before {
+    background-color: $color-brand-blue;
+  }
+
+  .owl-nav [class*=owl-] {
+    color: $color-brand-blue;
+
+    &:hover {
+      border: 1px solid $color-brand-gold;
+      background-color: $color-brand-gold;
+    }
+  }
+}
+
+.single-events-card:hover .events-content h3,
+.single-health-care-card:hover .health-care-content h3 {
+  color: $color-brand-gold;
+}
+
+.read-more-btn.active {
+  color: $color-brand-gold;
+}

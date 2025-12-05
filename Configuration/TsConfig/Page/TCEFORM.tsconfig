@@ -1,0 +1,13 @@
+#
+# TCEFORM
+#
+TCEFORM {
+    pages {
+
+    }
+    tt_content {
+        layout.addItems.4 = Text slightly over image
+        layout.addItems.5 = Centralized Content
+        layout.addItems.6 = Programs Carousel
+    }
+}

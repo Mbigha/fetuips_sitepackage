@@ -1,0 +1,47 @@
+
+.hero-slider2 {
+  .slider-item {
+    height: 438px;
+    padding-top: 200px;
+    @media (min-width: $bp-md) {
+      height: 380px;
+    }
+
+    @media (min-width: $bp-lg) {
+      height: 630px;
+    }
+
+    .overlay {
+      position: absolute;
+      width: 100%;
+      height: 100%;
+      top: 0;
+      left: 0;
+      bottom: 0;
+      background-color: $color-brand-blue-05;
+    }
+
+    .slider-content {
+      z-index: 2;
+
+      @media (min-width: $bp-lg) {
+        margin-left: 70px;
+      }
+
+      p {
+        font-size: 17px;
+      }
+
+      h1 {
+        line-height: 1;
+      }
+    }
+  }
+
+  &.owl-theme .owl-nav [class*=owl-] {
+    &:hover {
+      background-color: $color-brand-gold !important;
+      border-color: $color-brand-gold !important;
+    }
+  }
+}

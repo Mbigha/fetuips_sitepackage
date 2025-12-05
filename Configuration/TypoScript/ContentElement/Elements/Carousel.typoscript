@@ -1,0 +1,38 @@
+############################################
+#### CTYPE: FETUIPS SITEPACKAGE CAROUSEL ###
+############################################
+
+tt_content.fetuips_carousel >
+tt_content.fetuips_carousel =< lib.contentElement
+tt_content.fetuips_carousel {
+
+    ################
+    ### TEMPLATE ###
+    ################
+    templateName = Carousel
+
+    ##########################
+    ### DATA PREPROCESSING ###
+    ##########################
+    dataProcessing {
+        20 = TYPO3\CMS\Frontend\DataProcessing\DatabaseQueryProcessor
+        20 {
+            table = tx_fetuipssitepackage_carousel_item
+            pidInList.field = pid
+            where {
+                data = field:uid
+                intval = 1
+                wrap = tt_content=|
+            }
+            orderBy = sorting
+            dataProcessing {
+                10 = TYPO3\CMS\Frontend\DataProcessing\FilesProcessor
+                10 {
+                    references.fieldName = background_image
+                }
+            }
+            as = carouselItems
+        }
+    }
+
+}

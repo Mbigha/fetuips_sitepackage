@@ -1,0 +1,68 @@
+.navbar-area {
+  .mobile-responsive-nav {
+    .meanmenu-reveal {
+      color: $color-brand-blue !important;
+
+      span {
+        background: $color-brand-blue !important;
+      }
+    }
+
+    .mobile-responsive-menu.mean-container .mean-nav ul li a.active {
+      @extend .text-secondary;
+    }
+  }
+
+  .desktop-nav .navbar .navbar-nav .nav-item:hover .dropdown-menu {
+    margin-top: 5px;
+  }
+
+  .logo {
+    &__text {
+      font-size: 25px;
+      font-weight: 600;
+      color: $color-brand-gold;
+
+      @media (min-width: $bp-md) {
+        font-size: 30px;
+      }
+    }
+
+    .main-logo {
+      height: auto;
+      width: 25%;
+    }
+  }
+
+  &__contact {
+    font-size: 16px;
+    font-weight: 600;
+    color: $color-brand-blue !important;
+
+    span {
+      color: $color-brand-gold !important;
+    }
+  }
+
+  .navbar-nav {
+    .nav-item {
+      margin-bottom: 0;
+
+      a {
+        @extend .text-primary;
+
+        &.active,
+        &:focus,
+        &:hover {
+          @extend .text-secondary;
+        }
+      }
+    }
+
+    .dropdown-menu {
+      a {
+        border-bottom: 1px solid #ededed;
+      }
+    }
+  }
+}

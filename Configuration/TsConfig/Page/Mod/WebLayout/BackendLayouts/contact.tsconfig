@@ -1,0 +1,29 @@
+#
+# BACKENDLAYOUT: Contact
+#
+mod {
+    web_layout {
+        BackendLayouts {
+            contact {
+                title = LLL:EXT:fetuips_sitepackage/Resources/Private/Language/locallang_be.xlf:backend_layout.contact
+                config {
+                    backend_layout {
+                        colCount = 1
+                        rowCount = 1
+                        rows {
+                            1 {
+                                columns {
+                                    1 {
+                                        name = LLL:EXT:fetuips_sitepackage/Resources/Private/Language/locallang_be.xlf:backend_layout.column.normal
+                                        colPos = 0
+                                    }
+                                }
+                            }
+                        }
+                    }
+                }
+                icon = EXT:fetuips_sitepackage/Resources/Public/Images/BackendLayouts/default.png
+            }
+        }
+    }
+}

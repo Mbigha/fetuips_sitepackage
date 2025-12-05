@@ -1,0 +1,16 @@
+mod.wizards.newContentElement.wizardItems {
+   // add the content element to the tab "fetuips_sitepackage"
+   fetuips_sitepackage {
+      elements {
+         icon_card_group {
+            iconIdentifier = content-card-group
+            title = LLL:EXT:fetuips_sitepackage/Resources/Private/Language/locallang_be.xlf:iconCardGroupTitle
+            description = LLL:EXT:fetuips_sitepackage/Resources/Private/Language/locallang_be.xlf:iconCardGroupDescription
+            tt_content_defValues {
+               CType = icon_card_group
+            }
+         }
+      }
+      show := addToList(icon_card_group)
+   }
+}

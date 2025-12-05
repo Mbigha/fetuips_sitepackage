@@ -1,0 +1,41 @@
+
+<!--Start Faq Area-->
+<div class="faq-area ptb-100 bg-color-aqua-haze">
+    <div class="container">
+        <div class="row">
+            <div class="col-lg-6">
+                <div class="faq-left-content pl-20">
+                    <div class="faq-title">
+                        <f:format.html>{data.bodytext}</f:format.html>
+                    </div>
+                    <div class="accordion" id="accordionExample">
+                        <f:for each="{faqs}" as="faq" iteration="iterator">
+                            <div class="accordion-item">
+                                <h2 class="accordion-header" id="heading{iterator.cycle}">
+                                    <button class="accordion-button" type="button" data-bs-toggle="collapse"
+                                            data-bs-target="#collapse{iterator.cycle}" aria-expanded="true"
+                                            aria-controls="collapse{iterator.cycle}">
+                                        {iterator.cycle}. {faq.data.question}
+                                    </button>
+                                </h2>
+                                <div id="collapse{iterator.cycle}"
+                                     class="accordion-collapse collapse {f:if(condition: '{iterator.cycle} == 1', then: 'show')}"
+                                     aria-labelledby="heading{iterator.cycle}" data-bs-parent="#accordionExample">
+                                    <div class="accordion-body">
+                                        {faq.data.answer}
+                                    </div>
+                                </div>
+                            </div>
+                        </f:for>
+                    </div>
+                </div>
+            </div>
+            <div class="col-lg-6">
+                <div class="faq-image pr-20 mt-5 mt-lg-0">
+                    <f:image class="faq-area__image" src="fileadmin/user_upload/faqs.jpg" />
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+<!--End Faq Area-->

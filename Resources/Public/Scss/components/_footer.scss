@@ -1,0 +1,9 @@
+.footer {
+  &__logo {
+    width: 30%;
+  }
+
+  &__link:hover {
+    color: $color-brand-gold !important;
+  }
+}

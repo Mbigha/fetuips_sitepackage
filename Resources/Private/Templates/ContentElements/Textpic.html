@@ -1,0 +1,91 @@
+<html xmlns:f="http://typo3.org/ns/TYPO3/CMS/Fluid/ViewHelpers" data-namespace-typo3-fluid="true">
+<f:layout name="Default" />
+<f:section name="Header">
+
+    <f:if condition="{gallery.position.noWrap} != 1">
+        <f:render partial="Header/All" arguments="{_all}" />
+    </f:if>
+
+</f:section>
+<f:section name="Main">
+    <f:switch expression="{data.layout}">
+        <f:case value="4">
+            <div class="{data.additional_css_classes} about section-mb">
+                <div class="container">
+                    <div class="row align-items-center">
+                        <div class="col-lg-6">
+                            <div class="campus-image">
+                                <img class="about__image" src="{gallery.rows.1.columns.1.media.publicUrl}" alt="Image">
+                            </div>
+                        </div>
+                        <div class="col-lg-6">
+                            <div class="campus-content style-2">
+                                <div class="campus-title">
+                                    <f:format.html>{data.bodytext}</f:format.html>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </f:case>
+        <f:case value="5">
+            <div class="ptb-50">
+                <div class="container">
+                    <div class="col-md-7 mx-auto">
+                        <f:if condition="{files -> f:count()} > 0">
+                            <div class="col-lg-6 float-end">
+                                <div class="ps-3 pt-5 pb-3">
+                                    <img src="{files.0.publicUrl}">
+                                </div>
+                            </div>
+                        </f:if>
+                        <div class="col-12">
+                            <div class="faq-left-content pl-20">
+                                <div class="faq-title">
+                                    <f:format.html>{data.bodytext}</f:format.html>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="row">
+
+                    </div>
+                </div>
+            </div>
+        </f:case>
+        <f:defaultCase>
+            <div class="ce-textpic ce-{gallery.position.horizontal} ce-{gallery.position.vertical}{f:if(condition: gallery.position.noWrap, then: ' ce-nowrap')}">
+                <f:if condition="{gallery.position.vertical} != 'below'">
+                    <f:render partial="Media/Gallery" arguments="{_all}" />
+                </f:if>
+
+                <f:if condition="{data.bodytext}">
+                    <f:then>
+                        <div class="ce-bodytext">
+                            <f:if condition="{gallery.position.noWrap}">
+                                <f:render partial="Header/All" arguments="{_all}" />
+                            </f:if>
+                            <f:format.html>{data.bodytext}</f:format.html>
+                        </div>
+                    </f:then>
+                    <f:else>
+                        <f:if condition="{gallery.position.noWrap}">
+                            <f:if condition="{data.header}">
+                                <div class="ce-bodytext">
+                                    <f:render partial="Header/All" arguments="{_all}" />
+                                </div>
+                            </f:if>
+                        </f:if>
+                    </f:else>
+                </f:if>
+
+                <f:if condition="{gallery.position.vertical} == 'below'">
+                    <f:render partial="Media/Gallery" arguments="{_all}" />
+                </f:if>
+            </div>
+        </f:defaultCase>
+    </f:switch>
+
+</f:section>
+</html>

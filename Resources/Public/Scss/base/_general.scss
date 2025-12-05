@@ -1,0 +1,32 @@
+//Headings
+h3,
+h2,
+h4 {
+  color: $color-brand-blue;
+}
+
+p {
+  font-size: 16px;
+}
+
+ul,
+ol {
+  li {
+    margin-bottom: 10px;
+  }
+}
+
+body {
+  font-size: 16px;
+}
+
+//Media
+img {
+  height: auto;
+  object-fit: cover;
+}
+
+
+.switch-box {
+  display: none;
+}

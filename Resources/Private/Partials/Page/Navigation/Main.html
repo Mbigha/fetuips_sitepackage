@@ -1,0 +1,84 @@
+{namespace fet=FETUIPS\Fetuips\ViewHelpers}
+
+<f:variable name="programsDetailsPageId" value="{settings.programsDetailsPageId}" />
+
+<!-- Start Navbar Area -->
+<div class="navbar-area nav-bg-2">
+    <div class="mobile-responsive-nav">
+        <div class="container">
+            <div class="mobile-responsive-menu">
+                <div class="logo">
+                    <f:link.page class="logo__link d-flex align-items-center" pageUid="{rootPageId}">
+                        <f:image class="main-logo" src="{logoPath}" />
+                        <span class="logo__text">{siteTitle}</span>
+                    </f:link.page>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="desktop-nav">
+        <div class="container">
+            <nav class="navbar navbar-expand-md navbar-light">
+                <f:link.page pageUid="{rootPageId}" class="navbar-brand logo">
+                    <f:image class="main-logo" alt="logo" src="{logoPath}" />
+                    <span class="logo__text">{siteTitle}</span>
+                </f:link.page>
+                <div class="collapse navbar-collapse mean-menu me-auto flex-md-grow-0" id="navbarSupportedContent">
+                    <ul class="navbar-nav ms-auto">
+                        <f:for each="{mainnavigation}" as="navItem">
+                            <li class="nav-item">
+                                <a href="{navItem.link}"
+                                   class="nav-link {f:if(condition: navItem.current, then: 'active')}
+                                          {f:if(condition: navItem.children, then: 'dropdown-toggle')}">
+                                    {navItem.title}
+                                </a>
+                                <f:if condition="{navItem.data.uid} == 3">
+                                    <ul class="dropdown-menu">
+                                        <f:for each="{navItem.children}" as="child">
+                                            <li class="nav-item">
+                                                <f:link.page pageUid="{child.data.uid}">
+                                                    {child.title}
+                                                </f:link.page>
+                                            </li>
+                                        </f:for>
+                                        <li class="nav-item">
+                                            <a href="{f:uri.page(pageUid: 3)}#our-objectives">Our Objectives</a>
+                                        </li>
+                                    </ul>
+                                </f:if>
+                                <f:if condition="{navItem.data.uid} == 4">
+                                    <ul class="dropdown-menu">
+                                        <f:for each="{fet:getPrograms()}" as="program">
+                                            <li class="nav-item">
+                                                <f:link.action action="show" controller="Program" extensionName="Fetuips" pluginName="Fetuips"
+                                                    class="nav-link" pageUid="{programsDetailsPageId}" arguments="{program: program.uid}">
+                                                    {program.title}
+                                                </f:link.action>
+                                            </li>
+                                        </f:for>
+                                    </ul>
+                                </f:if>
+                                <f:if condition="{navItem.data.uid} == 11">
+                                    <ul class="dropdown-menu">
+                                        <f:for each="{navItem.children}" as="child">
+                                            <li class="nav-item">
+                                                <f:link.page pageUid="{child.data.uid}">
+                                                    {child.title}
+                                                </f:link.page>
+                                            </li>
+                                        </f:for>
+                                    </ul>
+                                </f:if>
+                            </li>
+                        </f:for>
+                    </ul>
+                </div>
+                <div class="navbar-area__contact d-none d-lg-block mx-3">
+                    <span>Call Us:</span> 677025591 / 671412516
+                </div>
+            </nav>
+        </div>
+    </div>
+</div>
+<!-- End Navbar Area -->

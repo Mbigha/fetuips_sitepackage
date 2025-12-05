@@ -1,0 +1,9 @@
+<f:layout name="Default" />
+<f:section name="Main">
+    <f:if condition="{data.uid} == 1 || {data.uid} == 8">
+        <f:else>
+            <f:render partial="PageBanner" arguments="{_all}" />
+        </f:else>
+    </f:if>
+    <f:cObject typoscriptObjectPath="lib.dynamicContent" data="{colPos: '0'}" />
+</f:section>

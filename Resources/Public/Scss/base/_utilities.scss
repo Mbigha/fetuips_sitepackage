@@ -1,0 +1,37 @@
+
+// Text color utility classes
+.text-primary {
+  color: $color-brand-blue !important;
+}
+
+.text-secondary {
+  color: $color-brand-gold !important;
+}
+
+
+// Background Colors
+.bg-primary {
+  background-color: $color-brand-blue !important;
+}
+
+.bg-secondary {
+  background-color: $color-brand-gold !important;
+}
+
+.bg-color-cello {
+  background-color: $color-neutral-cello !important;
+}
+
+.bg-color-aqua-haze {
+  background-color: $color-aqua-haze !important;
+}
+
+// Spacing utility classes
+.section-mb {
+  margin-bottom: 40px !important;
+
+
+  @media (min-width: $bp-lg) {
+    margin-bottom: 70px !important;
+  }
+}

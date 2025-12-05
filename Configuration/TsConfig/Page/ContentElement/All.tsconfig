@@ -1,0 +1,2 @@
+@import 'EXT:fetuips_sitepackage/Configuration/TsConfig/Page/ContentElement/Categories.tsconfig'
+@import 'EXT:fetuips_sitepackage/Configuration/TsConfig/Page/ContentElement/Elements/*.tsconfig'

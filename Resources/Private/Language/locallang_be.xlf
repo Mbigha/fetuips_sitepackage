@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+<xliff version="1.0">
+    <file source-language="en" datatype="plaintext" original="messages" date="2022-06-18UTC07:57:050">
+        <header>
+            <authorName>Sigala Mbigha</authorName>
+            <authorEmail>sigalambigha@gmail.com</authorEmail>
+        </header>
+        <body>
+            <trans-unit id="backend_layout.default">
+                <source>Default</source>
+            </trans-unit>
+            <trans-unit id="backend_layout.contact">
+                <source>Contact</source>
+            </trans-unit>
+            <trans-unit id="backend_layout.column.normal">
+                <source>Normal</source>
+            </trans-unit>
+            <trans-unit id="contentGroup.fetuipsSitepackage">
+                <source>Fetuips Content Elements</source>
+            </trans-unit>
+
+            <trans-unit id="fetuipsCarouselTitle">
+                <source>Carousel</source>
+            </trans-unit>
+            <trans-unit id="fetuipsCarouselDescription">
+                <source>Carousel content element for Fetuips Sitepackage</source>
+            </trans-unit>
+
+            <trans-unit id="tt_content.tx_fetuipssitepackage_carousel_item">
+                <source>Carousel Item</source>
+            </trans-unit>
+
+            <trans-unit id="carousel_item.tt_content">
+                <source>Carousel</source>
+            </trans-unit>
+            <trans-unit id="carousel_item.background_image">
+                <source>Image</source>
+            </trans-unit>
+
+            <trans-unit id="fetuipsFaqTitle">
+                <source>Frequently Asked Questions</source>
+            </trans-unit>
+            <trans-unit id="fetuipsFaqDescription">
+                <source>FAQ content element for Fetuips Sitepackage</source>
+            </trans-unit>
+            <trans-unit id="tt_content.tx_fetuipssitepackage_faq_item">
+                <source>Frequently Asked Questions</source>
+            </trans-unit>
+            <trans-unit id="faq_item.question">
+                <source>Question</source>
+            </trans-unit>
+            <trans-unit id="faq_item.answer">
+                <source>Answer</source>
+            </trans-unit>
+
+            <trans-unit id="iconCardGroupTitle">
+                <source>Icon Card Group</source>
+            </trans-unit>
+            <trans-unit id="iconCardGroupDescription">
+                <source>Icon card group content element for Fetuips Sitepackage</source>
+            </trans-unit>
+            <trans-unit id="tt_content.tx_fetuipssitepackage_icon_card_group_item">
+                <source>Icon Card Group Item</source>
+            </trans-unit>
+            <trans-unit id="icon_card_group.tt_content">
+                <source>Icon Card Group</source>
+            </trans-unit>
+        </body>
+    </file>
+</xliff>

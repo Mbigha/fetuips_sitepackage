@@ -1,0 +1,17 @@
+.page-banner-area {
+  padding-top: 60px;
+  padding-bottom: 60px;
+  text-align: center;
+
+  &.bg-2 {
+    background-image: none;
+  }
+
+  &::before {
+    background: $color-brand-blue;
+  }
+
+  .page-banner-content ul li:last-child {
+    color: $color-brand-gold
+  }
+}

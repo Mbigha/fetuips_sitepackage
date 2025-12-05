@@ -1,0 +1,25 @@
+<div class="academic-area pt-60 pb-100 why-choose-us">
+    <div class="container">
+        <div class="section-title">
+            <h2>{data.header}</h2>
+        </div>
+        <div class="row justify-content-center">
+            <f:for each="{records}" as="record">
+                <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-duration="1200" data-aos-delay="200" data-aos-once="true">
+                    <div class="single-academics-card reason">
+                        <div class="academic-top-content">
+                            <i class="{record.data.icon_class} reason__icon"></i>
+                            <a class=""><h3 class="reason__title">{record.data.title}</h3></a>
+                        </div>
+                        <p>{record.data.bodytext}</p>
+                    </div>
+                </div>
+            </f:for>
+        </div>
+        <div class="text-center ">
+            <f:link.page pageUid="9" class="why-choose-us__read-more">
+                View more reasons to choose FETUIPS
+            </f:link.page>
+        </div>
+    </div>
+</div>

@@ -1,0 +1,31 @@
+###################################################
+#### CTYPE: FETUIPS SITEPACKAGE Icon Card Group ###
+###################################################
+
+tt_content.icon_card_group >
+tt_content.icon_card_group =< lib.contentElement
+tt_content.icon_card_group {
+
+    ################
+    ### TEMPLATE ###
+    ################
+    templateName = IconCardGroup
+
+    ##########################
+    ### DATA PREPROCESSING ###
+    ##########################
+    dataProcessing {
+        20 = TYPO3\CMS\Frontend\DataProcessing\DatabaseQueryProcessor
+        20 {
+            table = tx_fetuipssitepackage_icon_card_group_item
+            pidInList.field = pid
+            where {
+                data = field:uid
+                intval = 1
+                wrap = tt_content=|
+            }
+            orderBy = sorting
+        }
+    }
+
+}

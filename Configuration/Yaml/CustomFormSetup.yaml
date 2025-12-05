@@ -1,0 +1,20 @@
+TYPO3:
+  CMS:
+    Form:
+      persistenceManager:
+        allowedExtensionPaths:
+          10: EXT:fetuips_sitepackage/Resources/Private/Forms/
+        allowSaveToExtensionPaths: true
+        allowDeleteFromExtensionPaths: true
+
+      prototypes:
+        standard:
+          formElementsDefinition:
+            Form:
+              renderingOptions:
+                templateRootPaths:
+                  100: 'EXT:fetuips_sitepackage/Resources/Private/Form/Frontend/Templates/'
+                partialRootPaths:
+                  100: 'EXT:fetuips_sitepackage/Resources/Private/Form/Frontend/Partials/'
+                layoutRootPaths:
+                  100: 'EXT:fetuips_sitepackage/Resources/Private/Form/Frontend/Layouts/'

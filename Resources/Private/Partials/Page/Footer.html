@@ -1,0 +1,106 @@
+{namespace fet=FETUIPS\Fetuips\ViewHelpers}
+
+<footer class="footer">
+    <!--Start Footer Area-->
+    <div class="footer-area pt-100 pb-70 bg-primary">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-4 col-sm-6">
+                    <div class="footer-logo-area">
+                        <f:link.page pageUid="{rootPageId}">
+                            <f:image class="footer__logo" src="{logoPath}" />
+                        </f:link.page>
+                        <div class="contact-list">
+                            <ul>
+                                <li class="d-flex">
+                                    <i class="ri-phone-fill text-white me-2"></i>
+                                    <a href="#">{settings.phone}</a>
+                                </li>
+                                <li class="d-flex">
+                                    <i class="ri-mail-fill text-white me-2"></i>
+                                    <a href="{settings.email}">{settings.email}</a>
+                                </li>
+                                <li class="d-flex">
+                                    <i class="ri-map-pin-line text-white me-2"></i>
+                                    <a>{settings.location}</a>
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-3 col-sm-6">
+                    <div class="footer-widjet">
+                        <h3><f:translate key="footer.quickLinks" extensionName="{extensionName}" /></h3>
+                        <div class="list">
+                            <ul>
+                                <f:for each="{quickLinks}" as="link">
+                                    <li><a class="footer__link" href="{link.link}">{link.title}</a></li>
+                                </f:for>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-3 col-sm-6">
+                    <div class="footer-widjet">
+                        <h3><f:translate key="footer.ourPrograms" extensionName="{extensionName}" /></h3>
+                        <div class="list">
+                            <ul>
+                                <f:for each="{fet:getPrograms(start: 1, limit: 4)}" as="program">
+                                    <li>
+                                        <f:link.action action="show" controller="Program" extensionName="Fetuips" pluginName="Fetuips"
+                                                       class="footer__link" pageUid="{settings.programsDetailsPageId}"
+                                                       arguments="{program: program.uid}">
+                                            {program.title}
+                                        </f:link.action>
+                                    </li>
+                                </f:for>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-2 col-sm-6">
+                    <div class="footer-widjet">
+                        <h3><f:translate key="footer.ourPrograms" extensionName="{extensionName}" /></h3>
+                        <div class="list">
+                            <ul>
+                                <f:for each="{fet:getPrograms(start: 5, limit: 8)}" as="program">
+                                    <li>
+                                        <f:link.action action="show" controller="Program" extensionName="Fetuips" pluginName="Fetuips"
+                                                       class="footer__link" pageUid="{settings.programsDetailsPageId}"
+                                                       arguments="{program: program.uid}">
+                                            {program.title}
+                                        </f:link.action>
+                                    </li>
+                                </f:for>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!--End Footer Area-->
+
+    <!--Start Copyright Area-->
+    <div class="copyright-area footer__copyright bg-color-cello">
+        <div class="container">
+            <div class="copyright">
+                <div class="row">
+                    <div class="col-12">
+                        <div class="copy text-center">
+                            <p>© {siteTitle}. All rights reserved.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!--End Copyright Area-->
+
+    <!-- Start Go Top Area -->
+    <div class="go-top bg-secondary">
+        <i class="ri-arrow-up-s-line"></i>
+        <i class="ri-arrow-up-s-line"></i>
+    </div>
+    <!-- End Go Top Area -->
+</footer>

@@ -1,0 +1,22 @@
+.contacts-form {
+  .error {
+    color: $color-brand-gold;
+  }
+
+  .form-control:focus {
+    border: 1px solid $color-brand-gold !important;
+  }
+
+  .submit button {
+    width: 100%;
+    background-color: $color-brand-gold !important;
+
+    &:hover {
+      background-color: $color-brand-blue !important;
+    }
+  }
+
+  #contactForm-11 {
+    scroll-margin-top: 17rem;
+  }
+}

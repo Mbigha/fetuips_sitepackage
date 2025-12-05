@@ -1,0 +1,7 @@
+#############################################################
+#### CONTENT ELEMENT RENDERING                           ####
+#### Manual inclusion to keep control over loading order ####
+#############################################################
+@import 'EXT:fetuips_sitepackage/Configuration/TypoScript/ContentElement/Elements/Carousel.typoscript'
+@import 'EXT:fetuips_sitepackage/Configuration/TypoScript/ContentElement/Elements/Faq.typoscript'
+@import 'EXT:fetuips_sitepackage/Configuration/TypoScript/ContentElement/Elements/IconCardGroup.typoscript'
